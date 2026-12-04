@@ -1,6 +1,6 @@
 # 白話需求，打造自己的 Web ERP
 
-本儲存庫的 EXE，皆由 **AIErpGenerator-NoApiCall** 產生。透過 AI 理解白話需求、整理業務流程，經規格驗證後建立 Web ERP，並匯出獨立 Windows EXE。
+本儲存庫的 EXE，皆由 **AIErpGenerator-NoApiCall** 產生。透過 AI 理解白話需求，建立 Web ERP，並匯出獨立 Windows EXE。
 
 - **不必寫程式**：以白話描述需求，建立自己的業務系統。
 - **快速生成作業**：影片展示包含百項維護作業的 ERP。
