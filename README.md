@@ -13,6 +13,9 @@
 
 下載不同產業的 EXE，以瀏覽器操作，資料保存在本機；實際功能依各 ERP 規格而定。
 
+介紹影片:
+https://youtu.be/Ms7e-Ej4fIA
+
 ## 版權聲明
 
 © 2026 Yi-Hu-Yueh. All rights reserved. 版權所有，保留一切權利。
