@@ -29,19 +29,25 @@ https://youtu.be/Ms7e-Ej4fIA
 
 以下為實際生成 ERP 的操作截圖，點選圖片可查看原尺寸。
 
-### 1. 三層主從單據畫面
+### 1. 雙清單關聯選取畫面
+
+透過「可選資料／已選資料」左右清單，多筆移入、移出關聯資料，並可分別搜尋與分頁。
+
+[![雙清單關聯選取：設備與適用零件的可選資料及已選資料](assets/screenshots/00-dual-list.jpg)](assets/screenshots/00-dual-list.jpg)
+
+### 2. 三層主從單據畫面
 
 空拍工程委託單 → 空拍任務 → 飛行執行紀錄，在同一個作業畫面依序查看三層資料。
 
 [![三層主從單據：空拍工程委託單、空拍任務與飛行執行紀錄](assets/screenshots/01-three-level.jpg)](assets/screenshots/01-three-level.jpg)
 
-### 2. 開窗多欄帶回畫面
+### 3. 開窗多欄帶回畫面
 
 選取無人機設備，一次帶回品牌、型號、飛行規格與實際每小時收費。
 
 [![開窗多欄帶回：選取無人機設備並確認帶回](assets/screenshots/02-lookup.jpg)](assets/screenshots/02-lookup.jpg)
 
-### 3. 自動生成的統計圖表
+### 4. 自動生成的統計圖表
 
 依業務資料彙總銷售金額，以長條圖與圓餅圖呈現排名及占比。
 
