@@ -1,29 +1,5 @@
 # 白話需求，打造自己的 Web ERP
 
-## 實際操作畫面
-
-以下為實際生成 ERP 的操作截圖，點選圖片可查看原尺寸。
-
-### 1. 三層主從單據畫面
-
-空拍工程委託單 → 空拍任務 → 飛行執行紀錄，在同一個作業畫面依序查看三層資料。
-
-[![三層主從單據：空拍工程委託單、空拍任務與飛行執行紀錄](assets/screenshots/01-three-level.jpg)](assets/screenshots/01-three-level.jpg)
-
-### 2. 開窗多欄帶回畫面
-
-選取無人機設備，一次帶回品牌、型號、飛行規格與實際每小時收費。
-
-[![開窗多欄帶回：選取無人機設備並確認帶回](assets/screenshots/02-lookup.jpg)](assets/screenshots/02-lookup.jpg)
-
-### 3. 自動生成的統計圖表
-
-依業務資料彙總銷售金額，以長條圖與圓餅圖呈現排名及占比。
-
-[![自動生成的統計圖表：樂器銷售金額排名與占比](assets/screenshots/03-statistics.jpg)](assets/screenshots/03-statistics.jpg)
-
----
-
 本儲存庫的 EXE，皆由 **AIErpGenerator-NoApiCall** 產生。透過 AI 理解白話需求，建立 Web ERP，並匯出獨立 Windows EXE。
 
 - **不必寫程式**：以白話描述需求，建立自己的業務系統。
@@ -45,3 +21,27 @@ https://youtu.be/Ms7e-Ej4fIA
 © 2026 Yi-Hu-Yueh. All rights reserved. 版權所有，保留一切權利。
 
 本專案之原創程式、文件及相關素材受著作權保護。除法律另有規定或另有明確授權外，未經權利人事先書面同意，不得重製、修改、散布、再授權或作商業利用。第三方元件仍依其各自授權條款辦理。
+
+---
+
+## 實際操作畫面
+
+以下為實際生成 ERP 的操作截圖，點選圖片可查看原尺寸。
+
+### 1. 三層主從單據畫面
+
+空拍工程委託單 → 空拍任務 → 飛行執行紀錄，在同一個作業畫面依序查看三層資料。
+
+[![三層主從單據：空拍工程委託單、空拍任務與飛行執行紀錄](assets/screenshots/01-three-level.jpg)](assets/screenshots/01-three-level.jpg)
+
+### 2. 開窗多欄帶回畫面
+
+選取無人機設備，一次帶回品牌、型號、飛行規格與實際每小時收費。
+
+[![開窗多欄帶回：選取無人機設備並確認帶回](assets/screenshots/02-lookup.jpg)](assets/screenshots/02-lookup.jpg)
+
+### 3. 自動生成的統計圖表
+
+依業務資料彙總銷售金額，以長條圖與圓餅圖呈現排名及占比。
+
+[![自動生成的統計圖表：樂器銷售金額排名與占比](assets/screenshots/03-statistics.jpg)](assets/screenshots/03-statistics.jpg)
