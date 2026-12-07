@@ -31,41 +31,28 @@ https://youtu.be/Ms7e-Ej4fIA
 
 ## 實際操作畫面
 
-以下為實際生成 ERP 的操作截圖，每個項目以兩張圖片水平並排，點選圖片可查看原尺寸。實際功能依各 ERP 規格而定。
+以下為實際生成 ERP 的操作截圖，每個項目包含兩種不同的 UI 元件，各用一張圖片示範並水平並排，點選圖片可查看原尺寸。實際功能依各 ERP 規格而定。
 
-### 1. 多圖片相簿｜房屋物件與照片瀏覽
+### 1. 多圖片相簿與條件式欄位｜圖片及欄位管理
 
-在「房屋物件維護」展開紀錄後，可分別管理「室內照片相簿」與「室外照片相簿」。每個相簿保留各自的圖片與排列順序，支援新增、前後移動及移除；點選縮圖即可放大檢視，以「上一張／下一張」逐張瀏覽，並顯示目前張數。
+**多圖片相簿：** 在「房屋物件維護」展開紀錄後，可分別管理「室內照片相簿」與「室外照片相簿」，新增圖片、調整順序或移除圖片。點選縮圖可放大檢視，並以「上一張／下一張」逐張瀏覽。
 
-<table>
-  <tr>
-    <th width="50%">展開紀錄：室內、室外兩個獨立相簿</th>
-    <th width="50%">點選放大：上一張／下一張與目前張數</th>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="assets/screenshots/00-image-album-grid.jpg"><img src="assets/screenshots/00-image-album-grid.jpg" alt="房屋物件維護：室內五張與室外三張照片分屬兩個獨立相簿，可新增、調整順序及移除圖片" width="100%"></a></td>
-    <td width="50%" valign="top"><a href="assets/screenshots/00-image-album-viewer.jpg"><img src="assets/screenshots/00-image-album-viewer.jpg" alt="房屋相簿放大檢視：顯示第一張共五張，可使用上一張與下一張切換照片" width="100%"></a></td>
-  </tr>
-</table>
-
-本例為虛構房屋資料；照片為公開授權的情境示意，並非該地址或同一實際房屋的實景。[圖片作者、授權及原始來源](assets/screenshots/IMAGE_CREDITS.md)。
-
-### 2. 條件式欄位｜動力類型切換
-
-在「車輛維護」切換「動力類型」，燃油車顯示排氣量及油箱容量；電動車改為顯示電池容量及充電規格。油電混合車則顯示排氣量、油箱容量與電池容量，版面隨選項即時調整。
+**條件式欄位：** 在「車輛維護」切換「動力類型」，燃油車顯示排氣量及油箱容量；電動車顯示電池容量及充電規格；油電混合車顯示排氣量、油箱容量與電池容量，版面隨選項即時調整。
 
 <table>
   <tr>
-    <th width="50%">燃油車：排氣量、油箱容量</th>
-    <th width="50%">電動車：電池容量、充電規格</th>
+    <th width="50%">多圖片相簿：室內、室外照片管理</th>
+    <th width="50%">條件式欄位：依動力類型顯示適用欄位</th>
   </tr>
   <tr>
-    <td width="50%" valign="top"><a href="assets/screenshots/00-conditional-fuel.jpg"><img src="assets/screenshots/00-conditional-fuel.jpg" alt="條件式欄位燃油車：顯示排氣量與油箱容量，隱藏電池容量與充電規格" width="100%"></a></td>
-    <td width="50%" valign="top"><a href="assets/screenshots/00-conditional-electric.jpg"><img src="assets/screenshots/00-conditional-electric.jpg" alt="條件式欄位電動車：顯示電池容量與充電規格，隱藏排氣量與油箱容量" width="100%"></a></td>
+    <td width="50%" valign="top"><a href="assets/screenshots/00-image-album-grid.jpg"><img src="assets/screenshots/00-image-album-grid.jpg" alt="多圖片相簿：房屋物件的室內與室外兩個獨立相簿，可新增、調整順序及移除圖片" width="100%"></a></td>
+    <td width="50%" valign="top"><a href="assets/screenshots/00-conditional-electric.jpg"><img src="assets/screenshots/00-conditional-electric.jpg" alt="條件式欄位：電動車顯示電池容量與充電規格，隱藏排氣量與油箱容量" width="100%"></a></td>
   </tr>
 </table>
 
-### 3. 樹狀清單與甘特圖｜關聯及進度
+房屋範例為虛構資料；照片為公開授權的情境示意，並非該地址或同一實際房屋的實景。[圖片作者、授權及原始來源](assets/screenshots/IMAGE_CREDITS.md)。
+
+### 2. 樹狀清單與甘特圖｜關聯及進度
 
 **樹狀清單：** 以企業組織示範，將「事業群 → 部門 → 員工」的實際隸屬關係逐層展開。可個別展開／收合，或使用「全部展開／全部收合」，點選節點查看資料明細。
 
@@ -84,7 +71,7 @@ https://youtu.be/Ms7e-Ej4fIA
   </tr>
 </table>
 
-### 4. 雙清單與三層主從｜關聯資料管理
+### 3. 雙清單與三層主從｜關聯資料管理
 
 **雙清單：** 透過「可選資料／已選資料」左右清單，多筆移入、移出關聯資料，並可分別搜尋與分頁。
 
@@ -101,7 +88,7 @@ https://youtu.be/Ms7e-Ej4fIA
   </tr>
 </table>
 
-### 5. 開窗與統計圖表｜資料帶回及分析
+### 4. 開窗與統計圖表｜資料帶回及分析
 
 **開窗多欄帶回：** 選取無人機設備，一次帶回品牌、型號、飛行規格與實際每小時收費。
 
