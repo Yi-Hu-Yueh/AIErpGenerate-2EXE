@@ -2,6 +2,13 @@
 
 本儲存庫的 EXE，皆由 **AIErpGenerator-NoApiCall** 產生。透過 AI 理解白話需求，建立 Web ERP，並匯出獨立 Windows EXE。
 
+用 AI 寫程式，費用分兩種：
+
+1. **依據帳戶**：每個星期有一定的用量，例如使用 Codex。
+2. **在程式中呼叫 AI（API 呼叫）**：依據 tokens 計費，每次呼叫都要付費。
+
+我的平台每個月只要幾十美金，就可以無限量使用。但是能寫的程式有類型限制，目前已實作 **ERP Generator**、**WebSite Generator**，以及**回合制經營模擬遊戲（Turn-Based Management Simulation）**。
+
 - **不必寫程式**：以白話描述需求，建立自己的業務系統。
 - **快速生成作業**：影片展示包含百項維護作業的 ERP。
 - **彈性調整需求**：透過生成平台擴充作業與欄位，保留既有資料。
